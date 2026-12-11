@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { TableCellsIcon, UserIcon, InformationCircleIcon, ArrowPathIcon } from '@heroicons/react/20/solid'
 
 const STATUS = {
@@ -11,8 +11,8 @@ const STATUS = {
 const BLOOM = { 1: 'Remember', 2: 'Understand', 3: 'Apply', 4: 'Analyse', 5: 'Evaluate', 6: 'Create' }
 const API_DOWN = 'Could not reach the FastAPI service. Start it with: uvicorn app.main:app --port 8000'
 
-async function post(path, text) {
-  const r = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text }) })
+async function post(path, text, changes) {
+  const r = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, ...changes }) })
   if (!r.ok) throw new Error(`${path} returned ${r.status}`)
   return r.json()
 }
@@ -42,12 +42,20 @@ export default function App() {
   const [picked, setPicked] = useState(null)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
+  const [changes, setChanges] = useState({ moves: {}, rejected: [] })
+  const [baseline, setBaseline] = useState(null)
+  const lastRun = useRef('')
 
-  async function run(t) {
+  async function run(t, ch = changes) {
+    lastRun.current = t
     setBusy(true); setError('')
     try {
-      const [a, s] = await Promise.all([post('/api/analyse', t), post('/api/student', t)])
-      setAnalysis(a); setStudent(s); setPicked(a.required[0]?.skill ?? null)
+      const hasChanges = Object.keys(ch.moves).length || ch.rejected.length
+      const [a, s, base] = await Promise.all([post('/api/analyse', t, ch), post('/api/student', t, ch),
+        hasChanges ? post('/api/analyse', t, { moves: {}, rejected: [] }) : null])
+      setBaseline((base ?? a).summary)
+      setAnalysis(a); setStudent(s)
+      setPicked(p => (a.required.some(r => r.skill === p) ? p : a.required[0]?.skill ?? null))
     } catch (e) {
       setError(API_DOWN)
     } finally { setBusy(false) }
@@ -58,6 +66,15 @@ export default function App() {
       .then(([j, c]) => { setJds(j); setCurriculum(c); setText(j[0].text); run(j[0].text) })
       .catch(() => setError(API_DOWN))
   }, [])
+
+  useEffect(() => {
+    if (!text || text === lastRun.current) return
+    const id = setTimeout(() => run(text), 700)
+    return () => clearTimeout(id)
+  }, [text])
+
+  function applyChanges(next) { setChanges(next); run(text, next) }
+  const resetChanges = () => applyChanges({ moves: {}, rejected: [] })
 
   const tabs = [['faculty', 'Curriculum gap map', TableCellsIcon], ['student', 'Student progress', UserIcon]]
 
@@ -98,10 +115,11 @@ export default function App() {
       )}
 
       <main className="mx-auto grid w-full max-w-[1440px] flex-1 gap-5 px-6 py-5 lg:grid-cols-[360px_minmax(0,1fr)]">
-        <JDPanel jds={jds} text={text} setText={setText} run={run} busy={busy} analysis={analysis} picked={picked} setPicked={setPicked} />
+        <JDPanel jds={jds} text={text} setText={setText} run={run} busy={busy} analysis={analysis} picked={picked} setPicked={setPicked} setBaseline={setBaseline} />
         {view === 'faculty'
-          ? <GapMap curriculum={curriculum} analysis={analysis} picked={picked} setPicked={setPicked} busy={busy} />
-          : <StudentView student={student} busy={busy} />}
+          ? <GapMap curriculum={curriculum} analysis={analysis} picked={picked} setPicked={setPicked} busy={busy}
+              changes={changes} applyChanges={applyChanges} resetChanges={resetChanges} baseline={baseline} />
+          : <StudentView student={student} busy={busy} changes={changes} resetChanges={resetChanges} />}
       </main>
 
       <Footer />
@@ -109,7 +127,7 @@ export default function App() {
   )
 }
 
-function JDPanel({ jds, text, setText, run, busy, analysis, picked, setPicked }) {
+function JDPanel({ jds, text, setText, run, busy, analysis, picked, setPicked, setBaseline }) {
   return (
     <section className="flex flex-col gap-5">
       <div className="glass p-4">
@@ -128,7 +146,7 @@ function JDPanel({ jds, text, setText, run, busy, analysis, picked, setPicked })
           {busy && <ArrowPathIcon className="h-4 w-4 motion-safe:animate-spin" aria-hidden="true" />}
           {busy ? 'Analysing' : 'Run gap analysis'}
         </button>
-        <p className="mt-2 text-[12px] text-muted">Sample job descriptions were written for this demo.</p>
+        <p className="mt-2 text-[12px] text-muted">Sample job descriptions were written for this demo. Edit the text and the analysis reruns as you type.</p>
       </div>
 
       <div className="glass">
@@ -136,7 +154,7 @@ function JDPanel({ jds, text, setText, run, busy, analysis, picked, setPicked })
           <h2 className="text-base font-semibold">Skills in this job description</h2>
           <p className="text-[12px] text-muted">{analysis ? analysis.extraction : 'Skill dictionary with action-verb rules'}. Level read from the job's wording.</p>
         </div>
-        {!analysis || busy ? (
+        {!analysis ? (
           <div className="space-y-3 p-4">{Array.from({ length: 7 }, (_, i) => <Skel key={i} className="h-5" />)}</div>
         ) : (
           <table className="w-full text-sm">
@@ -164,8 +182,8 @@ function JDPanel({ jds, text, setText, run, busy, analysis, picked, setPicked })
   )
 }
 
-function GapMap({ curriculum, analysis, picked, setPicked, busy }) {
-  if (!curriculum || !analysis || busy) {
+function GapMap({ curriculum: baseCurriculum, analysis, picked, setPicked, busy, changes, applyChanges, resetChanges, baseline }) {
+  if (!baseCurriculum || !analysis) {
     return (
       <section className="glass p-4" aria-busy="true">
         <Skel className="h-5 w-56" />
@@ -173,15 +191,40 @@ function GapMap({ curriculum, analysis, picked, setPicked, busy }) {
       </section>
     )
   }
+  const curriculum = analysis.curriculum ?? baseCurriculum
   const cp = analysis.checkpoint_semester, rec = analysis.recruitment_semester
   const req = analysis.required
   const sel = req.find(r => r.skill === picked)
+  const semOf = {}
+  curriculum.semesters.forEach(s => s.courses.forEach(c => { semOf[c.code] = { sem: s.sem, course: c } }))
+  const allMaps = sel ? curriculum.semesters.flatMap(s => s.courses.flatMap(c => c.cos.flatMap(co => co.skills
+    .filter(x => x.skill === sel.skill)
+    .map(x => ({ sem: s.sem, course: c, co, level: x.level, key: `${c.code}:${co.id}:${sel.skill}` }))))) : []
+  const moveCourse = (code, sem) => {
+    const orig = semOf[code].course.original_sem ?? semOf[code].sem
+    const moves = { ...changes.moves }
+    if (Number(sem) === orig) delete moves[code]; else moves[code] = Number(sem)
+    applyChanges({ ...changes, moves })
+  }
+  const toggleMap = key => applyChanges({ ...changes, rejected: changes.rejected.includes(key) ? changes.rejected.filter(k => k !== key) : [...changes.rejected, key] })
+  const nChanges = Object.keys(changes.moves).length + changes.rejected.length
   return (
-    <section className="flex min-w-0 flex-col gap-5">
+    <section className={`flex min-w-0 flex-col gap-5 transition-opacity ${busy ? 'opacity-70' : ''}`} aria-busy={busy}>
+      {nChanges > 0 && (
+        <div className="glass flex flex-wrap items-center justify-between gap-3 px-4 py-3">
+          <div className="text-sm">
+            <span className="font-semibold">Proposed curriculum changes ({nChanges}): </span>
+            {[...Object.entries(changes.moves).map(([code, sem]) => `${code} ${semOf[code]?.course.name} moved from Semester ${semOf[code]?.course.original_sem} to ${sem}`),
+              ...changes.rejected.map(k => `mapping ${k.split(':').slice(0, 2).join(' ')} rejected by faculty`)].join('; ')}
+          </div>
+          <button onClick={resetChanges} className="rounded-lg border border-amber-700/40 bg-white/70 px-3 py-1.5 text-sm font-medium hover:bg-white">Reset to current syllabus</button>
+        </div>
+      )}
       <div className="flex flex-wrap gap-3">
         {Object.entries(STATUS).map(([k, s]) => (
           <div key={k} className={`rounded-xl border px-4 py-2 ${s.cls}`}>
             <span className="text-2xl font-bold tabular-nums">{analysis.summary[k]}</span> <span className="text-sm font-semibold">{s.label}</span>
+            {nChanges > 0 && baseline && baseline[k] !== analysis.summary[k] && <span className="ml-1 text-xs">(was {baseline[k]})</span>}
           </div>
         ))}
       </div>
@@ -221,10 +264,13 @@ function GapMap({ curriculum, analysis, picked, setPicked, busy }) {
                       <td className={`sticky left-0 z-10 px-3 py-1.5 tabular-nums text-muted ${rowBg}`}>{i === 0 ? sem.sem : ''}</td>
                       <td className={`sticky left-12 z-10 border-r border-line px-3 py-1.5 ${rowBg}`}>
                         <span className="font-medium">{c.code}</span> <span className="text-muted">{c.name}</span>
+                        {c.original_sem && <span className="mt-0.5 block w-fit rounded bg-amber-700 px-1.5 py-0.5 text-[11px] font-semibold text-white">Moved from Semester {c.original_sem}</span>}
                       </td>
                       {req.map(r => {
-                        const hits = c.cos.flatMap(co => co.skills.filter(s => s.skill === r.skill).map(s => ({ ...s, co: co.id })))
-                        if (!hits.length) return <td key={r.skill} className="border-l border-line" />
+                        const all = c.cos.flatMap(co => co.skills.filter(s => s.skill === r.skill).map(s => ({ ...s, co: co.id })))
+                        const hits = all.filter(h => !changes.rejected.includes(`${c.code}:${h.co}:${r.skill}`))
+                        if (!all.length) return <td key={r.skill} className="border-l border-line" />
+                        if (!hits.length) return <td key={r.skill} className="border-l border-line px-2 py-1.5 text-[12px] text-muted line-through">{all[0].co} rejected</td>
                         const best = hits.reduce((a, b) => (b.level > a.level ? b : a))
                         const st = cellStatus({ sem: sem.sem, level: best.level }, r.level, cp, rec)
                         return <td key={r.skill} className={`border-l border-line px-2 py-1.5 font-semibold ${STATUS[st].cls}`}>{best.co} · {BLOOM[best.level]}</td>
@@ -252,11 +298,32 @@ function GapMap({ curriculum, analysis, picked, setPicked, busy }) {
             <dt className="text-muted">Rule result</dt><dd>{sel.reason}</dd>
             <dt className="text-muted">Mapped course outcomes</dt>
             <dd>
-              {sel.mappings.length ? (
-                <ul className="space-y-1">
-                  {sel.mappings.map(m => <li key={m.course + m.co}>Semester {m.sem}, {m.course_name} {m.co}: “{m.co_text}” ({BLOOM[m.level]})</li>)}
+              {allMaps.length ? (
+                <ul className="space-y-2">
+                  {allMaps.map(m => {
+                    const rejected = changes.rejected.includes(m.key)
+                    return (
+                      <li key={m.key} className={`rounded-lg border border-amber-800/20 bg-white/50 p-2.5 ${rejected ? 'opacity-60' : ''}`}>
+                        <div className={rejected ? 'line-through' : ''}>{m.course.name} {m.co.id}: “{m.co.text}” ({BLOOM[m.level]})</div>
+                        <div className="mt-1.5 flex flex-wrap items-center gap-x-5 gap-y-1 text-[13px]">
+                          <label className="inline-flex items-center gap-1.5">
+                            <input type="checkbox" checked={!rejected} onChange={() => toggleMap(m.key)} className="h-4 w-4 accent-amber-700" />
+                            Faculty approved
+                          </label>
+                          <label className="inline-flex items-center gap-1.5">
+                            Taught in
+                            <select value={m.sem} onChange={e => moveCourse(m.course.code, e.target.value)}
+                              className="rounded border border-amber-700/30 bg-white/80 px-1.5 py-0.5">
+                              {[1, 2, 3, 4, 5, 6, 7].map(n => <option key={n} value={n}>Semester {n}</option>)}
+                            </select>
+                          </label>
+                        </div>
+                      </li>
+                    )
+                  })}
                 </ul>
               ) : 'No course outcome maps to this skill.'}
+              <p className="mt-2 text-[12px]">Try it: move a course to an earlier semester, or untick a mapping, and the map, counts and student next steps update.</p>
             </dd>
           </dl>
         </div>
@@ -265,8 +332,8 @@ function GapMap({ curriculum, analysis, picked, setPicked, busy }) {
   )
 }
 
-function StudentView({ student, busy }) {
-  if (!student || busy) {
+function StudentView({ student, busy, changes, resetChanges }) {
+  if (!student) {
     return (
       <section className="flex flex-col gap-5" aria-busy="true">
         <div className="glass p-4"><Skel className="h-6 w-40" /><Skel className="mt-3 h-4 w-72" /></div>
@@ -274,8 +341,15 @@ function StudentView({ student, busy }) {
       </section>
     )
   }
+  const nChanges = Object.keys(changes.moves).length + changes.rejected.length
   return (
-    <section className="flex min-w-0 flex-col gap-5">
+    <section className={`flex min-w-0 flex-col gap-5 transition-opacity ${busy ? 'opacity-70' : ''}`} aria-busy={busy}>
+      {nChanges > 0 && (
+        <div className="glass flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm">
+          <span>Next steps reflect {nChanges} proposed curriculum change{nChanges > 1 ? 's' : ''} from the gap map.</span>
+          <button onClick={resetChanges} className="rounded-lg border border-amber-700/40 bg-white/70 px-3 py-1.5 font-medium hover:bg-white">Reset to current syllabus</button>
+        </div>
+      )}
       <div className="glass flex flex-wrap items-start justify-between gap-4 p-4">
         <div>
           <h2 className="text-2xl font-bold">{student.student.name}</h2>

@@ -11,6 +11,8 @@ app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http
 
 class JD(BaseModel):
     text: str
+    moves: dict[str, int] = {}
+    rejected: list[str] = []
 
 
 @app.get("/api/health")
@@ -30,9 +32,9 @@ def sample_jds():
 
 @app.post("/api/analyse")
 def analyse(jd: JD):
-    return engine.analyse(jd.text)
+    return engine.analyse(jd.text, jd.moves, jd.rejected)
 
 
 @app.post("/api/student")
 def student(jd: JD):
-    return engine.student_readiness(jd.text)
+    return engine.student_readiness(jd.text, jd.moves, jd.rejected)

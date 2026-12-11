@@ -49,11 +49,12 @@ def _level(text):
 def extract_skills(jd_text):
     """Return required skills: id, level and the JD line each came from."""
     found = {}
-    for line in [l.strip() for l in jd_text.splitlines() if l.strip()]:
+    sentences = re.split(r"(?<=[.!?])\s+|\n+", jd_text)
+    for line in [l.strip() for l in sentences if l.strip()]:
         clauses = re.split(r",|;|\band\b|\bor\b", line, flags=re.I)
         line_level = _level(line)
         for skill in SKILLS:
-            pattern = r"\b(" + "|".join(skill["patterns"]) + r")\b"
+            pattern = r"(?<![a-z0-9])(" + "|".join(skill["patterns"]) + r")(?![a-z0-9])"
             if not re.search(pattern, line, re.I):
                 continue
             clause = next((c for c in clauses if re.search(pattern, c, re.I)), line)
@@ -65,13 +66,30 @@ def extract_skills(jd_text):
     return list(found.values())
 
 
-def mappings_for(skill_id):
-    out = []
+def effective_curriculum(moves=None):
+    """The curriculum with any proposed semester moves applied: {course_code: new_semester}."""
+    moves = moves or {}
+    sems = {n: [] for n in range(1, 8)}
     for sem in CURRICULUM["semesters"]:
+        for course in sem["courses"]:
+            target = int(moves.get(course["code"], sem["sem"]))
+            moved = dict(course, original_sem=sem["sem"]) if target != sem["sem"] else course
+            sems[max(1, min(7, target))].append(moved)
+    return dict(CURRICULUM, semesters=[{"sem": n, "courses": c} for n, c in sems.items()])
+
+
+def mapping_key(course, co, skill):
+    return f"{course}:{co}:{skill}"
+
+
+def mappings_for(skill_id, cur=None, rejected=()):
+    cur = cur or CURRICULUM
+    out = []
+    for sem in cur["semesters"]:
         for course in sem["courses"]:
             for co in course["cos"]:
                 for s in co["skills"]:
-                    if s["skill"] == skill_id:
+                    if s["skill"] == skill_id and mapping_key(course["code"], co["id"], skill_id) not in rejected:
                         out.append({"sem": sem["sem"], "course": course["code"], "course_name": course["name"],
                                     "co": co["id"], "co_text": co["text"], "level": s["level"]})
     return out
@@ -97,20 +115,23 @@ def status_for(req_level, maps, cp, rec):
     return "late", f"First taught in Semester {first}, {when}.{gap}"
 
 
-def analyse(jd_text):
+def analyse(jd_text, moves=None, rejected=()):
     cp, rec = CURRICULUM["checkpoint_semester"], CURRICULUM["recruitment_semester"]
+    cur = effective_curriculum(moves)
+    rejected = set(rejected or ())
     required = extract_skills(jd_text)
     for r in required:
-        r["mappings"] = mappings_for(r["skill"])
+        r["mappings"] = mappings_for(r["skill"], cur, rejected)
         r["status"], r["reason"] = status_for(r["level"], r["mappings"], cp, rec)
         r["status_label"] = STATUSES[r["status"]].format(cp=cp)
     summary = {k: sum(1 for r in required if r["status"] == k) for k in STATUSES}
-    return {"checkpoint_semester": cp, "recruitment_semester": rec, "required": required,
+    return {"checkpoint_semester": cp, "recruitment_semester": rec, "required": required, "curriculum": cur,
+            "rejected": sorted(rejected),
             "summary": summary, "extraction": "Rule-based skill dictionary (LLM in build phase)"}
 
 
-def student_readiness(jd_text):
-    result = analyse(jd_text)
+def student_readiness(jd_text, moves=None, rejected=()):
+    result = analyse(jd_text, moves, rejected)
     cp = result["checkpoint_semester"]
     done = {c["code"] for c in STUDENT["completed_courses"]}
     self_rep = {s["skill"]: s["note"] for s in STUDENT["self_reported"]}
@@ -143,9 +164,10 @@ def student_readiness(jd_text):
 
 def next_step(r):
     later = sorted((m for m in r["mappings"] if m["level"] >= r["level"]), key=lambda m: m["sem"])
-    if r["status"] == "upcoming" and later:
+    rec = CURRICULUM["recruitment_semester"]
+    if later and later[0]["sem"] < rec:
         m = later[0]
-        return f"Comes in Semester {m['sem']}: {m['course_name']} ({m['co']}). Aim for {r['level_name']} level there."
+        return f"Taught in Semester {m['sem']}: {m['course_name']} ({m['co']}). Aim for {r['level_name']} level there."
     if later:
         m = later[0]
         return (f"Taught in Semester {m['sem']} ({m['course_name']}), after recruitment starts. "
