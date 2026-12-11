@@ -1,0 +1,22 @@
+[
+  {"id": "problem_solving", "name": "Problem solving", "patterns": ["problem[- ]solving"]},
+  {"id": "python", "name": "Python", "patterns": ["python", "pandas"]},
+  {"id": "java", "name": "Java", "patterns": ["java(?!script)"]},
+  {"id": "oop", "name": "Object-oriented programming", "patterns": ["object[- ]oriented", "oop"]},
+  {"id": "data_structures", "name": "Data structures", "patterns": ["data structures?"]},
+  {"id": "algorithms", "name": "Algorithms", "patterns": ["algorithms?"]},
+  {"id": "sql", "name": "SQL", "patterns": ["sql", "mysql", "postgres"]},
+  {"id": "db_design", "name": "Database design", "patterns": ["database schemas?", "schema design", "normali[sz]"]},
+  {"id": "os_linux", "name": "Linux and OS", "patterns": ["linux", "unix", "shell"]},
+  {"id": "networking", "name": "Networking", "patterns": ["networking", "tcp"]},
+  {"id": "git", "name": "Git", "patterns": ["git", "version control"]},
+  {"id": "rest_api", "name": "REST APIs", "patterns": ["rest apis?", "restful", "apis?"]},
+  {"id": "javascript", "name": "JavaScript", "patterns": ["javascript", "typescript"]},
+  {"id": "html_css", "name": "HTML and CSS", "patterns": ["html", "css"]},
+  {"id": "testing", "name": "Testing", "patterns": ["unit tests?", "testing", "test cases"]},
+  {"id": "statistics", "name": "Statistics", "patterns": ["statistics?", "statistical", "probability"]},
+  {"id": "data_viz", "name": "Data visualisation", "patterns": ["dashboards?", "power bi", "tableau", "visuali[sz]"]},
+  {"id": "cloud", "name": "Cloud platforms", "patterns": ["aws", "azure", "gcp", "cloud"]},
+  {"id": "docker", "name": "Docker", "patterns": ["docker", "containers?"]},
+  {"id": "communication", "name": "Communication", "patterns": ["communicat\\w*", "present insights", "stakeholders?"]}
+]
