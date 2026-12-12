@@ -5,3 +5,15 @@ __pycache__/
 .venv/
 .env
 .DS_Store
+backend/db.sqlite3
+backend/media/
+_to_delete/
+
+# Working files and raw sources kept out of the repo (not needed to run the app)
+*.docx
+*.xlsx
+merged_learning_materials.pdf
+vtu/
+data/sources/roadmaps/
+data/sources/syllabus_text/
+data/sources/curriculum_extraction/

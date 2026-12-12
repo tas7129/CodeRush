@@ -1,0 +1,1806 @@
+{
+ "Cyber Security": {
+  "roadmap": "Cyber Security",
+  "source": "roadmap.sh open-source content, github.com/kamranahmedse/developer-roadmap @ 7fe3c2333d",
+  "nodes": [
+   {
+    "label": "Access Control Lists (ACLs)",
+    "file": "roadmaps/cyber-security/content/acl@35oCRzhzpVfitQPL4K9KC.md"
+   },
+   {
+    "label": "ACLs",
+    "file": "roadmaps/cyber-security/content/acls@8JM95sonFUhZCdaynUA_M.md"
+   },
+   {
+    "label": "Antimalware",
+    "file": "roadmaps/cyber-security/content/antimalware@9QtY1hMJ7NKLFztYK-mHY.md"
+   },
+   {
+    "label": "Antivirus",
+    "file": "roadmaps/cyber-security/content/antivirus@3140n5prZYySsuBHjqGOJ.md"
+   },
+   {
+    "label": "any.run",
+    "file": "roadmaps/cyber-security/content/anyrun@GZHFR43UzN0WIIxGKZOdX.md"
+   },
+   {
+    "label": "APT",
+    "file": "roadmaps/cyber-security/content/apt@l0BvDtwWoRSEjm6O0WDPy.md"
+   },
+   {
+    "label": "ARP",
+    "file": "roadmaps/cyber-security/content/arp@M52V7hmG4ORf4TIVw3W3J.md"
+   },
+   {
+    "label": "ARP",
+    "file": "roadmaps/cyber-security/content/arp@fzdZF-nzIL69kaA7kwOCn.md"
+   },
+   {
+    "label": "ARP Troubleshooting",
+    "file": "roadmaps/cyber-security/content/arp@hkO3Ga6KctKODr4gos6qX.md"
+   },
+   {
+    "label": "MITRE ATT&CK Framework",
+    "file": "roadmaps/cyber-security/content/attck@auR7fNyd77W2UA-PjXeJS.md"
+   },
+   {
+    "label": "Authentication vs. Authorization",
+    "file": "roadmaps/cyber-security/content/authentication-vs-authorization@WG7DdsxESm31VcLFfkVTz.md"
+   },
+   {
+    "label": "autopsy",
+    "file": "roadmaps/cyber-security/content/autopsy@bIwpjIoxSUZloxDuQNpMu.md"
+   },
+   {
+    "label": "AWS",
+    "file": "roadmaps/cyber-security/content/aws@0LztOTc3NG3OujCVwlcVU.md"
+   },
+   {
+    "label": "Azure",
+    "file": "roadmaps/cyber-security/content/azure@GklBi7Qx1akN_cS9UMrha.md"
+   },
+   {
+    "label": "Bash",
+    "file": "roadmaps/cyber-security/content/bash@tao0Bb_JR0Ubl62HO8plp.md"
+   },
+   {
+    "label": "Threat Hunting Basics",
+    "file": "roadmaps/cyber-security/content/basics-and-concepts-of-threat-hunting@_x3BgX93N-Pt1_JK7wk0p.md"
+   },
+   {
+    "label": "Basics of Computer Networking",
+    "file": "roadmaps/cyber-security/content/basics-of-computer-networking@T0aU8ZQGShmF9uXhWY4sD.md"
+   },
+   {
+    "label": "Intrusion Detection and Prevention Systems",
+    "file": "roadmaps/cyber-security/content/basics-of-ids-and-ips@FJsEBOFexbDyAj86XWBCc.md"
+   },
+   {
+    "label": "Network Attached Storage (NAS) and Storage Area Networks (SAN)",
+    "file": "roadmaps/cyber-security/content/basics-of-nas-and-san@umbMBQ0yYmB5PgWfY6zfO.md"
+   },
+   {
+    "label": "Reverse Engineering Fundamentals",
+    "file": "roadmaps/cyber-security/content/basics-of-reverse-engineering@uoGA4T_-c-2ip_zfEUcJJ.md"
+   },
+   {
+    "label": "Subnetting Fundamentals",
+    "file": "roadmaps/cyber-security/content/basics-of-subnetting@E8Z7qFFW-I9ivr0HzoXCq.md"
+   },
+   {
+    "label": "Threat Intelligence and Open-Source Intelligence (OSINT) Fundamentals",
+    "file": "roadmaps/cyber-security/content/basics-of-threat-intel-osint@wN5x5pY53B8d0yopa1z8F.md"
+   },
+   {
+    "label": "Vulnerability Management",
+    "file": "roadmaps/cyber-security/content/basics-of-vulnerability-management@lcxAXtO6LoGd85nOFnLo8.md"
+   },
+   {
+    "label": "Blue / Red / Purple Teams",
+    "file": "roadmaps/cyber-security/content/blue--red--purple-teams@7tDxTcKJNAUxbHLPCnPFO.md"
+   },
+   {
+    "label": "Bluetooth",
+    "file": "roadmaps/cyber-security/content/bluetooth@DbWf5LdqiByPiJa4xHtl_.md"
+   },
+   {
+    "label": "Box",
+    "file": "roadmaps/cyber-security/content/box@4Man3Bd-ySLFlAdxbLOHw.md"
+   },
+   {
+    "label": "Brute Force vs. Password Spraying",
+    "file": "roadmaps/cyber-security/content/brute-force-vs-password-spray@Q0i-plPQkb_NIvOQBVaDd.md"
+   },
+   {
+    "label": "Buffer Overflow",
+    "file": "roadmaps/cyber-security/content/buffer-overflow@n8ZOZxNhlnw7DpzoXe_f_.md"
+   },
+   {
+    "label": "Bus",
+    "file": "roadmaps/cyber-security/content/bus@0DWh4WmLK_ENDuqQmQcu4.md"
+   },
+   {
+    "label": "C++",
+    "file": "roadmaps/cyber-security/content/c@8jj9hpe9jQIgCc8Txyw3O.md"
+   },
+   {
+    "label": "cat",
+    "file": "roadmaps/cyber-security/content/cat@D2ptX6ja_HvFEafMIzWOy.md"
+   },
+   {
+    "label": "CCNA",
+    "file": "roadmaps/cyber-security/content/ccna@4RD22UZATfL8dc71YkJwQ.md"
+   },
+   {
+    "label": "CEH",
+    "file": "roadmaps/cyber-security/content/ceh@AAo7DXB7hyBzO6p05gx1i.md"
+   },
+   {
+    "label": "Certificates",
+    "file": "roadmaps/cyber-security/content/certificates@WXRaVCYwuGQsjJ5wyvbea.md"
+   },
+   {
+    "label": "CIDR",
+    "file": "roadmaps/cyber-security/content/cidr@PPIH1oHW4_ZDyD3U3shDg.md"
+   },
+   {
+    "label": "CIS",
+    "file": "roadmaps/cyber-security/content/cis@sSihnptkoEqUsHjDpckhG.md"
+   },
+   {
+    "label": "CISA",
+    "file": "roadmaps/cyber-security/content/cisa@lqFp4VLY_S-5tAbhNQTew.md"
+   },
+   {
+    "label": "CISM",
+    "file": "roadmaps/cyber-security/content/cism@s86x24SHPEbbOB9lYNU-w.md"
+   },
+   {
+    "label": "CISSP",
+    "file": "roadmaps/cyber-security/content/cissp@BqvijNoRzSGYLCMP-6hhr.md"
+   },
+   {
+    "label": "Cloud Skills and Knowledge",
+    "file": "roadmaps/cyber-security/content/cloud-skills-and-knowledge@vVaBQ5VtsE_ZeXbCOF8ux.md"
+   },
+   {
+    "label": "Common Commands",
+    "file": "roadmaps/cyber-security/content/common-commands@WDrSO7wBNn-2jB8mcyT7j.md"
+   },
+   {
+    "label": "Common Ports and Their Uses",
+    "file": "roadmaps/cyber-security/content/common-ports-and-their-uses@0tx2QYDYXhm85iYrCWd9U.md"
+   },
+   {
+    "label": "Common Protocols and Their Uses",
+    "file": "roadmaps/cyber-security/content/common-protocols-and-their-uses@ViF-mpR17MB3_KJ1rV8mS.md"
+   },
+   {
+    "label": "Compliance",
+    "file": "roadmaps/cyber-security/content/compliance@05Gbgy6aawYlYIx38u8DE.md"
+   },
+   {
+    "label": "CompTIA A+",
+    "file": "roadmaps/cyber-security/content/comptia-a@lbAgU5lR1O7L_5mCbNz_D.md"
+   },
+   {
+    "label": "CompTIA Linux+",
+    "file": "roadmaps/cyber-security/content/comptia-linux@p34Qwlj2sjwEPR2ay1WOK.md"
+   },
+   {
+    "label": "CompTIA Network+",
+    "file": "roadmaps/cyber-security/content/comptia-network@4RGbNOfMPDbBcvUFWTTCV.md"
+   },
+   {
+    "label": "CompTIA Security+",
+    "file": "roadmaps/cyber-security/content/comptia-security@AxeDcKK3cUtEojtHQPBw7.md"
+   },
+   {
+    "label": "Computer Hardware Components",
+    "file": "roadmaps/cyber-security/content/computer-hardware-components@Ih0YZt8u9vDwYo8y1t41n.md"
+   },
+   {
+    "label": "Connection Types",
+    "file": "roadmaps/cyber-security/content/connection-types-and-their-function@F1QVCEmGkgvz-_H5lTxY2.md"
+   },
+   {
+    "label": "Containment",
+    "file": "roadmaps/cyber-security/content/containment@l7WnKuR2HTD4Vf9U2TxkK.md"
+   },
+   {
+    "label": "Zero Trust",
+    "file": "roadmaps/cyber-security/content/core-concepts-of-zero-trust@HavEL0u65ZxHt92TfbLzk.md"
+   },
+   {
+    "label": "CREST",
+    "file": "roadmaps/cyber-security/content/crest@rA1skdztev3-8VmAtIlmr.md"
+   },
+   {
+    "label": "Cybersecurity Framework (CSF)",
+    "file": "roadmaps/cyber-security/content/csf@HjfgaSEZjW9BOXy_Ixzkk.md"
+   },
+   {
+    "label": "Cross-Site Request Forgery (CSRF)",
+    "file": "roadmaps/cyber-security/content/csrf@pK2iRArULlK-B3iSVo4-n.md"
+   },
+   {
+    "label": "curl",
+    "file": "roadmaps/cyber-security/content/curl@W7iQUCjODGYgE4PjC5TZI.md"
+   },
+   {
+    "label": "Cyber Kill Chain",
+    "file": "roadmaps/cyber-security/content/cyber-kill-chain@H38Vb7xvuBJXVzgPBdRdT.md"
+   },
+   {
+    "label": "dd for Incident Response and Discovery",
+    "file": "roadmaps/cyber-security/content/dd@9xbU_hrEOUtMm-Q09Fe6t.md"
+   },
+   {
+    "label": "Deauth Attack",
+    "file": "roadmaps/cyber-security/content/deauth-attack@LfWJJaT3fv0p6fUeS8b84.md"
+   },
+   {
+    "label": "default gateway",
+    "file": "roadmaps/cyber-security/content/default-gateway@5rKaFtjYx0n2iF8uTLs8X.md"
+   },
+   {
+    "label": "DHCP",
+    "file": "roadmaps/cyber-security/content/dhcp@R5HEeh6jwpQDo27rz1KSH.md"
+   },
+   {
+    "label": "Dynamic Host Configuration Protocol (DHCP)",
+    "file": "roadmaps/cyber-security/content/dhcp@T4312p70FqRBkzVfWKMaR.md"
+   },
+   {
+    "label": "Diamond Model",
+    "file": "roadmaps/cyber-security/content/diamond-model@AY-hoPGnAZSd1ExaYX8LR.md"
+   },
+   {
+    "label": "Operating System Versions and Differences",
+    "file": "roadmaps/cyber-security/content/different-versions-and-differences@yXOGqlufAZ69uiBzKFfh6.md"
+   },
+   {
+    "label": "dig",
+    "file": "roadmaps/cyber-security/content/dig@D2YYv1iTRGken75sHO0Gt.md"
+   },
+   {
+    "label": "dig",
+    "file": "roadmaps/cyber-security/content/dig@XyaWZZ45axJMKXoWwsyFj.md"
+   },
+   {
+    "label": "Directory Traversal Attacks",
+    "file": "roadmaps/cyber-security/content/directory-traversal@L0ROYh2DNlkybNDO2ezJY.md"
+   },
+   {
+    "label": "Data Loss Prevention (DLP)",
+    "file": "roadmaps/cyber-security/content/dlp@iolsTC-63d_1wzKGul-cT.md"
+   },
+   {
+    "label": "DMZ",
+    "file": "roadmaps/cyber-security/content/dmz@gfpvDQz61I3zTB7tGu7vp.md"
+   },
+   {
+    "label": "DNS Poisoning/DNS Spoofing/DNS Cache Poisoning",
+    "file": "roadmaps/cyber-security/content/dns-poisoning@urtsyYWViEzbqYLoNfQAh.md"
+   },
+   {
+    "label": "Domain Name System (DNS)",
+    "file": "roadmaps/cyber-security/content/dns@ORIdKG8H97VkBUYpiDtXf.md"
+   },
+   {
+    "label": "DNS",
+    "file": "roadmaps/cyber-security/content/dns@r1IKvhpwg2umazLGlQZL1.md"
+   },
+   {
+    "label": "DNSSEC",
+    "file": "roadmaps/cyber-security/content/dnssec@LLGXONul7JfZGUahnK0AZ.md"
+   },
+   {
+    "label": "DoS vs DDoS",
+    "file": "roadmaps/cyber-security/content/dos-vs-ddos@IF5H0ZJ72XnqXti3jRWYF.md"
+   },
+   {
+    "label": "Drive-by Attack",
+    "file": "roadmaps/cyber-security/content/drive-by-attack@cO70zHvHgBAH29khF-hBW.md"
+   },
+   {
+    "label": "Dropbox",
+    "file": "roadmaps/cyber-security/content/dropbox@9OastXVfiG1YRMm68ecnn.md"
+   },
+   {
+    "label": "Dumpster Diving",
+    "file": "roadmaps/cyber-security/content/dumpster-diving@Iu0Qtk13RjrhHpSlm0uyh.md"
+   },
+   {
+    "label": "EAP vs PEAP",
+    "file": "roadmaps/cyber-security/content/eap-vs-peap@1jwtExZzR9ABKvD_S9zFG.md"
+   },
+   {
+    "label": "Endpoint Detection and Response (EDR)",
+    "file": "roadmaps/cyber-security/content/edr@QvHWrmMzO8IvNQ234E_wf.md"
+   },
+   {
+    "label": "Endpoint Security",
+    "file": "roadmaps/cyber-security/content/endpoint-security@LEgJtu1GZKOtoAXyOGWLE.md"
+   },
+   {
+    "label": "Eradication",
+    "file": "roadmaps/cyber-security/content/eradication@N17xAIo7sgbB0nrIDMWju.md"
+   },
+   {
+    "label": "ESXi",
+    "file": "roadmaps/cyber-security/content/esxi@BisNooct1vJDKaBKsGR7_.md"
+   },
+   {
+    "label": "Event Logs",
+    "file": "roadmaps/cyber-security/content/event-logs@KbFwL--xF-eYjGy8PZdrM.md"
+   },
+   {
+    "label": "What is Evil Twin attack",
+    "file": "roadmaps/cyber-security/content/evil-twin@O1fY2n40yjZtJUEeoItKr.md"
+   },
+   {
+    "label": "False Negatives and False Positives",
+    "file": "roadmaps/cyber-security/content/false-negative--false-positive@XwRCZf-yHJsXVjaRfb3R4.md"
+   },
+   {
+    "label": "Firewalls and Next-Generation Firewalls",
+    "file": "roadmaps/cyber-security/content/firewall--nextgen-firewall@tWDo5R3KU5KOjDdtv801x.md"
+   },
+   {
+    "label": "Firewall Logs",
+    "file": "roadmaps/cyber-security/content/firewall-logs@np0PwKy-EvIa_f_LC6Eem.md"
+   },
+   {
+    "label": "FTK Imager",
+    "file": "roadmaps/cyber-security/content/ftk-imager@_jJhL1RtaqHJmlcWrd-Ak.md"
+   },
+   {
+    "label": "FTP vs SFTP",
+    "file": "roadmaps/cyber-security/content/ftp-vs-sftp@9Z6HPHPj4escSVDWftFEx.md"
+   },
+   {
+    "label": "FTP",
+    "file": "roadmaps/cyber-security/content/ftp@ftYYMxRpVer-jgSswHLNa.md"
+   },
+   {
+    "label": "Fundamental IT Skills",
+    "file": "roadmaps/cyber-security/content/fundamental-it-skills@oimYzZYFXKjgvc7D4c-2u.md"
+   },
+   {
+    "label": "GCP",
+    "file": "roadmaps/cyber-security/content/gcp@tOLA5QPKi6LHl1ljsOMwX.md"
+   },
+   {
+    "label": "GIAC",
+    "file": "roadmaps/cyber-security/content/giac@ZiUT-lyIBfHTzG-dwSy96.md"
+   },
+   {
+    "label": "Go",
+    "file": "roadmaps/cyber-security/content/go@jehVvdz8BnruKjqHMKu5v.md"
+   },
+   {
+    "label": "Google Drive",
+    "file": "roadmaps/cyber-security/content/google-drive@fTZ4PqH-AMhYA_65w4wFO.md"
+   },
+   {
+    "label": "Google Workspace (Formerly G Suite)",
+    "file": "roadmaps/cyber-security/content/google-suite@IOK_FluAv34j3Tj_NvwdO.md"
+   },
+   {
+    "label": "GPEN",
+    "file": "roadmaps/cyber-security/content/gpen@t4h9rEKWz5Us0qJKXhxlX.md"
+   },
+   {
+    "label": "grep",
+    "file": "roadmaps/cyber-security/content/grep@Dfz-6aug0juUpMmOJLCJ9.md"
+   },
+   {
+    "label": "Group Policy",
+    "file": "roadmaps/cyber-security/content/group-policy@FxuMJmDoDkIsPFp2iocFg.md"
+   },
+   {
+    "label": "GSEC",
+    "file": "roadmaps/cyber-security/content/gsec@nlmATCTgHoIoMcEOW8bUW.md"
+   },
+   {
+    "label": "GTFOBINS",
+    "file": "roadmaps/cyber-security/content/gtfobins@Jd9t8e9r29dHRsN40dDOk.md"
+   },
+   {
+    "label": "Guest Operating Systems",
+    "file": "roadmaps/cyber-security/content/guestos@LocGETHz6ANYinNd5ZLsS.md"
+   },
+   {
+    "label": "GWAPT",
+    "file": "roadmaps/cyber-security/content/gwapt@rwniCTWfYpKP5gi02Pa9f.md"
+   },
+   {
+    "label": "HackTheBox",
+    "file": "roadmaps/cyber-security/content/hackthebox@wkuE_cChPZT2MHyGjUuU4.md"
+   },
+   {
+    "label": "Hashing",
+    "file": "roadmaps/cyber-security/content/hashing@0UZmAECMnfioi-VeXcvg8.md"
+   },
+   {
+    "label": "head",
+    "file": "roadmaps/cyber-security/content/head@VNmrb5Dm4UKUgL8JBfhnE.md"
+   },
+   {
+    "label": "Host Intrusion Prevention System (HIPS)",
+    "file": "roadmaps/cyber-security/content/hips@l5EnhOCnkN-RKvgrS9ylH.md"
+   },
+   {
+    "label": "Honeypots",
+    "file": "roadmaps/cyber-security/content/honeypots@bj5YX8zhlam0yoNckL8e4.md"
+   },
+   {
+    "label": "Host-Based Firewall",
+    "file": "roadmaps/cyber-security/content/host-based-firewall@jWl1VWkZn3n1G2eHq6EnX.md"
+   },
+   {
+    "label": "Host Operating System",
+    "file": "roadmaps/cyber-security/content/hostos@p7w3C94xjLwSMm5qA8XlL.md"
+   },
+   {
+    "label": "hping",
+    "file": "roadmaps/cyber-security/content/hping@Cclbt4bNfkHwFwZOvJuLK.md"
+   },
+   {
+    "label": "Human Resources in Cybersecurity",
+    "file": "roadmaps/cyber-security/content/hr@05tH6WhToC615JTFN-TPc.md"
+   },
+   {
+    "label": "HTTP / HTTPS",
+    "file": "roadmaps/cyber-security/content/http--https@3Awm221OJHxXNLiL9yxfd.md"
+   },
+   {
+    "label": "Hybrid Cloud Model",
+    "file": "roadmaps/cyber-security/content/hybrid@ywRlTuTfh5-NHnv4ZyW1t.md"
+   },
+   {
+    "label": "Hypervisor",
+    "file": "roadmaps/cyber-security/content/hypervisor@CIoLaRv5I3sCr9tBnZHEi.md"
+   },
+   {
+    "label": "Infrastructure as a Service (IaaS)",
+    "file": "roadmaps/cyber-security/content/iaas@1nPifNUm-udLChIqLC_uK.md"
+   },
+   {
+    "label": "iCloud",
+    "file": "roadmaps/cyber-security/content/icloud@E7yfALgu9E2auOYDOTmex.md"
+   },
+   {
+    "label": "iCloud",
+    "file": "roadmaps/cyber-security/content/icloud@Wqy6ki13hP5c0VhGYEhHj.md"
+   },
+   {
+    "label": "Identification",
+    "file": "roadmaps/cyber-security/content/identification@XsRoldaBXUSiGbvY1TjQd.md"
+   },
+   {
+    "label": "Impersonation",
+    "file": "roadmaps/cyber-security/content/impersonation@ZEgxmvjWPp5NofLFz_FTJ.md"
+   },
+   {
+    "label": "Infrared",
+    "file": "roadmaps/cyber-security/content/infrared@KsZ63c3KQLLn373c5CZnp.md"
+   },
+   {
+    "label": "Operating System Installation and Configuration",
+    "file": "roadmaps/cyber-security/content/installation-and-configuration@02aaEP9E5tlefeGBxf_Rj.md"
+   },
+   {
+    "label": "Installing Software and Applications",
+    "file": "roadmaps/cyber-security/content/installing-software-and-applications@Ot3LGpM-CT_nKsNqIKIye.md"
+   },
+   {
+    "label": "IP",
+    "file": "roadmaps/cyber-security/content/ip@FdoqB2---uDAyz6xZjk_u.md"
+   },
+   {
+    "label": "IPAM",
+    "file": "roadmaps/cyber-security/content/ipam@hN8p5YBcSaPm-byQUIz8L.md"
+   },
+   {
+    "label": "ipconfig",
+    "file": "roadmaps/cyber-security/content/ipconfig@IXNGFF4sOFbQ_aND-ELK0.md"
+   },
+   {
+    "label": "ipconfig",
+    "file": "roadmaps/cyber-security/content/ipconfig@u-6xuZUyOrogh1bU4cwER.md"
+   },
+   {
+    "label": "IPsec",
+    "file": "roadmaps/cyber-security/content/ipsec@gNFVtBxSYP5Uw3o3tlJ0M.md"
+   },
+   {
+    "label": "iptables",
+    "file": "roadmaps/cyber-security/content/iptables@jr8JlyqmN3p7Ol3_kD9AH.md"
+   },
+   {
+    "label": "ISO",
+    "file": "roadmaps/cyber-security/content/iso@oRssaVG-K-JwlL6TAHhXw.md"
+   },
+   {
+    "label": "JavaScript",
+    "file": "roadmaps/cyber-security/content/javascript@2SThr6mHpX6rpW-gmsqxG.md"
+   },
+   {
+    "label": "Joe Sandbox",
+    "file": "roadmaps/cyber-security/content/joe-sandbox@h__KxKa0Q74_egY7GOe-L.md"
+   },
+   {
+    "label": "Jump Server",
+    "file": "roadmaps/cyber-security/content/jump-server@UF3BV1sEEOrqh5ilnfM1B.md"
+   },
+   {
+    "label": "Kali Linux",
+    "file": "roadmaps/cyber-security/content/kali-linux@w6wXkoLrv0_d-Ah0txUHd.md"
+   },
+   {
+    "label": "Kerberos",
+    "file": "roadmaps/cyber-security/content/kerberos@lG6afUOx3jSQFxbH92otL.md"
+   },
+   {
+    "label": "Key Exchange",
+    "file": "roadmaps/cyber-security/content/key-exchange@rmR6HJqEhHDgX55Xy5BAW.md"
+   },
+   {
+    "label": "Kill Chain",
+    "file": "roadmaps/cyber-security/content/kill-chain@7Bmp4x6gbvWMuVDdGRUGj.md"
+   },
+   {
+    "label": "Known vs. Unknown Threats",
+    "file": "roadmaps/cyber-security/content/known-vs-unknown@HPlPGKs7NLqmBidHJkOZg.md"
+   },
+   {
+    "label": "Local Area Networks (LANs)",
+    "file": "roadmaps/cyber-security/content/lan@xWxusBtMEWnd-6n7oqjHz.md"
+   },
+   {
+    "label": "LDAP",
+    "file": "roadmaps/cyber-security/content/ldap@lV3swvD6QGLmD9iVfbKIF.md"
+   },
+   {
+    "label": "LDAPS",
+    "file": "roadmaps/cyber-security/content/ldaps@z_fDvTgKw51Uepo6eMQd9.md"
+   },
+   {
+    "label": "Malware Analysis and Types",
+    "file": "roadmaps/cyber-security/content/learn-how-malware-works-and-types@v7CD_sHqLWbm9ibXXESIK.md"
+   },
+   {
+    "label": "Legal Departments and Cybersecurity",
+    "file": "roadmaps/cyber-security/content/legal@C5bCIdPi0gGkY_r4qqoXZ.md"
+   },
+   {
+    "label": "Lessons Learned",
+    "file": "roadmaps/cyber-security/content/lessons-learned@ErRol7AT02HTn3umsPD_0.md"
+   },
+   {
+    "label": "Linux",
+    "file": "roadmaps/cyber-security/content/linux@4frVcjYI1VlVU9hQgpwcT.md"
+   },
+   {
+    "label": "Local Authentication",
+    "file": "roadmaps/cyber-security/content/local-auth@vYvFuz7lAJXZ1vK_4999a.md"
+   },
+   {
+    "label": "Localhost",
+    "file": "roadmaps/cyber-security/content/localhost@0TWwox-4pSwuXojI8ixFO.md"
+   },
+   {
+    "label": "LOLBAS",
+    "file": "roadmaps/cyber-security/content/lolbas@10qbxX8DCrfyH7tgYexxQ.md"
+   },
+   {
+    "label": "Loopback",
+    "file": "roadmaps/cyber-security/content/loopback@W_oloLu2Euz5zRSy7v_T8.md"
+   },
+   {
+    "label": "Mandatory Access Control (MAC)",
+    "file": "roadmaps/cyber-security/content/mac-based@OAukNfV5T0KTnIF9jKYRF.md"
+   },
+   {
+    "label": "MacOS",
+    "file": "roadmaps/cyber-security/content/macos@dztwr-DSckggQbcNIi4_2.md"
+   },
+   {
+    "label": "Metropolitan Area Network (MAN)",
+    "file": "roadmaps/cyber-security/content/man@LrwTMH_1fTd8iB9wJg-0t.md"
+   },
+   {
+    "label": "Management",
+    "file": "roadmaps/cyber-security/content/management@s9tHpzYRj2HCImwQhnjFM.md"
+   },
+   {
+    "label": "memdump",
+    "file": "roadmaps/cyber-security/content/memdump@wspNQPmqWRjKoFm6x_bVw.md"
+   },
+   {
+    "label": "Memory Leak",
+    "file": "roadmaps/cyber-security/content/memory-leak@nOND14t7ISgSH3zNpV3F8.md"
+   },
+   {
+    "label": "Mesh Network Topology",
+    "file": "roadmaps/cyber-security/content/mesh@PYeF15e7iVB9seFrrO7W6.md"
+   },
+   {
+    "label": "Multi-Factor Authentication (MFA) and Two-Factor Authentication (2FA)",
+    "file": "roadmaps/cyber-security/content/mfa--2fa@pnfVrOjDeG1uYAeqHxhJP.md"
+   },
+   {
+    "label": "Man-in-the-middle attack",
+    "file": "roadmaps/cyber-security/content/mitm@ODlVT6MhV-RVUbRMG0mHi.md"
+   },
+   {
+    "label": "Microsoft Office Suite",
+    "file": "roadmaps/cyber-security/content/ms-office-suite@-5haJATqlmj0SFSFAqN6A.md"
+   },
+   {
+    "label": "NAC-based",
+    "file": "roadmaps/cyber-security/content/nac-based@6oAzYfwsHQYNVbi7c2Tly.md"
+   },
+   {
+    "label": "NAT",
+    "file": "roadmaps/cyber-security/content/nat@Kkd3f_0OYNCdpDgrJ-_Ju.md"
+   },
+   {
+    "label": "GUI vs. CLI Navigation",
+    "file": "roadmaps/cyber-security/content/navigating-using-gui-and-cli@MGitS_eJBoY99zOR-W3F4.md"
+   },
+   {
+    "label": "NetFlow",
+    "file": "roadmaps/cyber-security/content/netflow@xXz-SwvXA2cLfdCd-hLtW.md"
+   },
+   {
+    "label": "netstat",
+    "file": "roadmaps/cyber-security/content/netstat@2M3PRbGzo14agbEPe32ww.md"
+   },
+   {
+    "label": "Networking Knowledge",
+    "file": "roadmaps/cyber-security/content/networking-knowledge@gSLr-Lc119eX9Ig-kDzJ2.md"
+   },
+   {
+    "label": "NFC",
+    "file": "roadmaps/cyber-security/content/nfc@hwAUFLYpc_ftCfXq95dey.md"
+   },
+   {
+    "label": "Network Intrusion Detection System (NIDS)",
+    "file": "roadmaps/cyber-security/content/nids@LIPtxl_oKZRcbvXT4EdNf.md"
+   },
+   {
+    "label": "NIPS",
+    "file": "roadmaps/cyber-security/content/nips@7w9qj16OD4pUzq-ItdxeK.md"
+   },
+   {
+    "label": "NIST",
+    "file": "roadmaps/cyber-security/content/nist@SOkJUTd1NUKSwYMIprv4m.md"
+   },
+   {
+    "label": "NMAP",
+    "file": "roadmaps/cyber-security/content/nmap@Hoou7kWyfB2wx_yFHug_H.md"
+   },
+   {
+    "label": "NMAP",
+    "file": "roadmaps/cyber-security/content/nmap@xqwIEyGfdZFxk6QqbPswe.md"
+   },
+   {
+    "label": "nslookup",
+    "file": "roadmaps/cyber-security/content/nslookup@OUarb1oS1-PX_3OXNR0rV.md"
+   },
+   {
+    "label": "nslookup",
+    "file": "roadmaps/cyber-security/content/nslookup@tk4iG5i1Ml9w9KRO1tGJU.md"
+   },
+   {
+    "label": "Network Time Protocol (NTP)",
+    "file": "roadmaps/cyber-security/content/ntp@tf0TymdPHbplDHvuVIIh4.md"
+   },
+   {
+    "label": "Obfuscation",
+    "file": "roadmaps/cyber-security/content/obfuscation@kxlg6rpfqqoBfmMMg3EkJ.md"
+   },
+   {
+    "label": "OneDrive",
+    "file": "roadmaps/cyber-security/content/onedrive@MWqnhDKm9jXvDDjkeVNxm.md"
+   },
+   {
+    "label": "Operating System Hardening",
+    "file": "roadmaps/cyber-security/content/operating-system-hardening@_S25EOGS3P8647zLM5i-g.md"
+   },
+   {
+    "label": "Operating Systems",
+    "file": "roadmaps/cyber-security/content/operating-systems@UY6xdt_V3YMkZxZ1hZLvW.md"
+   },
+   {
+    "label": "OS-Independent Troubleshooting",
+    "file": "roadmaps/cyber-security/content/os-independent-troubleshooting@pJUhQin--BGMuXHPwx3JJ.md"
+   },
+   {
+    "label": "OSCP",
+    "file": "roadmaps/cyber-security/content/oscp@SwVGVP2bbCFs2uNg9Qtxb.md"
+   },
+   {
+    "label": "Platform as a Service (PaaS)",
+    "file": "roadmaps/cyber-security/content/paas@PQ_np6O-4PK2V-r5lywQg.md"
+   },
+   {
+    "label": "Packet Captures",
+    "file": "roadmaps/cyber-security/content/packet-captures@TIxEkfBrN6EXQ3IKP1B7u.md"
+   },
+   {
+    "label": "Packet Sniffers",
+    "file": "roadmaps/cyber-security/content/packet-sniffers@k6UX0BJho5arjGD2RWPgH.md"
+   },
+   {
+    "label": "ParrotOS",
+    "file": "roadmaps/cyber-security/content/parrotos@zR6djXnfTSFVEfvJonQjf.md"
+   },
+   {
+    "label": "Pass the Hash",
+    "file": "roadmaps/cyber-security/content/pass-the-hash@sMuKqf27y4iG0GrCdF5DN.md"
+   },
+   {
+    "label": "Patching",
+    "file": "roadmaps/cyber-security/content/patching@e-MDyUR3GEv-e4Qsx_5vV.md"
+   },
+   {
+    "label": "Penetration Testing Rules of Engagement",
+    "file": "roadmaps/cyber-security/content/penetration-testing-rules-of-engagement@NkAAQikwH-A6vrF8fWpuB.md"
+   },
+   {
+    "label": "File CRUD Operations in Operating Systems",
+    "file": "roadmaps/cyber-security/content/performing-crud-on-files@zRXyoJMap9irOYo3AdHE8.md"
+   },
+   {
+    "label": "Perimeter, DMZ, and Segmentation",
+    "file": "roadmaps/cyber-security/content/perimiter-vs-dmz-vs-segmentation@PUgPgpKio4Npzs86qEXa7.md"
+   },
+   {
+    "label": "Phishing",
+    "file": "roadmaps/cyber-security/content/phishing@7obusm5UtHwWMcMMEB3lt.md"
+   },
+   {
+    "label": "picoCTF",
+    "file": "roadmaps/cyber-security/content/picoctf@pou5xHwnz9Zsy5J6lNlKq.md"
+   },
+   {
+    "label": "ping",
+    "file": "roadmaps/cyber-security/content/ping@GuuY-Q6FZzfspB3wrH64r.md"
+   },
+   {
+    "label": "ping",
+    "file": "roadmaps/cyber-security/content/ping@yfTpp-ePuDB931FnvNB-Y.md"
+   },
+   {
+    "label": "Public Key Infrastructure (PKI)",
+    "file": "roadmaps/cyber-security/content/pki@fxyJxrf3mnFTa3wXk1MCW.md"
+   },
+   {
+    "label": "Port Blocking",
+    "file": "roadmaps/cyber-security/content/port-blocking@W7bcydXdwlubXF2PHKOuq.md"
+   },
+   {
+    "label": "Port Scanners",
+    "file": "roadmaps/cyber-security/content/port-scanners@iJRQHzh5HXADuWpCouwxv.md"
+   },
+   {
+    "label": "PowerShell",
+    "file": "roadmaps/cyber-security/content/power-shell@paY9x2VJA98FNGBFGRXp2.md"
+   },
+   {
+    "label": "Preparation",
+    "file": "roadmaps/cyber-security/content/preparation@w6V4JOtXKCMPAkKIQxvMg.md"
+   },
+   {
+    "label": "Private vs Public Keys",
+    "file": "roadmaps/cyber-security/content/private-vs-public-keys@7svh9qaaPp0Hz23yinIye.md"
+   },
+   {
+    "label": "Private",
+    "file": "roadmaps/cyber-security/content/private@ecpMKP1cQXXsfKETDUrSf.md"
+   },
+   {
+    "label": "Privilege escalation",
+    "file": "roadmaps/cyber-security/content/privilege-escalation@cvI8-sxY5i8lpelW9iY_5.md"
+   },
+   {
+    "label": "Programming Skills and Knowledge (Optional But Recommended)",
+    "file": "roadmaps/cyber-security/content/programming-skills@_RnuQ7952N8GWZfPD60sJ.md"
+   },
+   {
+    "label": "Protocol Analyzers",
+    "file": "roadmaps/cyber-security/content/protocol-analyzers@K05mEAsjImyPge0hDtsU0.md"
+   },
+   {
+    "label": "proxmox",
+    "file": "roadmaps/cyber-security/content/proxmox@jqX1A5hFF3Qznqup4lfiF.md"
+   },
+   {
+    "label": "Public vs Private IP Addresses",
+    "file": "roadmaps/cyber-security/content/public-vs-private-ip-addresses@2nQfhnvBjJg1uDZ28aE4v.md"
+   },
+   {
+    "label": "Public Cloud",
+    "file": "roadmaps/cyber-security/content/public@ZDj7KBuyZsKyEMZViMoXW.md"
+   },
+   {
+    "label": "pwn.college",
+    "file": "roadmaps/cyber-security/content/pwncollege@WCeJrvWl837m1BIjuA1Mu.md"
+   },
+   {
+    "label": "Python",
+    "file": "roadmaps/cyber-security/content/python@XiHvGy--OkPFfJeKA6-LP.md"
+   },
+   {
+    "label": "RADIUS",
+    "file": "roadmaps/cyber-security/content/radius@tH3RLnJseqOzRIbZMklHD.md"
+   },
+   {
+    "label": "RDP",
+    "file": "roadmaps/cyber-security/content/rdp@Ia6M1FKPNpqLDiWx7CwDh.md"
+   },
+   {
+    "label": "Reconnaissance",
+    "file": "roadmaps/cyber-security/content/reconnaissance@UU_inxa8Y2lLP2BRhdLDT.md"
+   },
+   {
+    "label": "Recovery",
+    "file": "roadmaps/cyber-security/content/recovery@vFjbZAJq8OfLb3_tsc7oT.md"
+   },
+   {
+    "label": "Replay Attack",
+    "file": "roadmaps/cyber-security/content/replay-attack@mIX8PsIGuwgPCGQZ6ok2H.md"
+   },
+   {
+    "label": "Ring",
+    "file": "roadmaps/cyber-security/content/ring@9vEUVJ8NTh0wKyIE6-diY.md"
+   },
+   {
+    "label": "Risk Management Framework (RMF)",
+    "file": "roadmaps/cyber-security/content/rmf@fjEdufrZAfW4Rl6yDU8Hk.md"
+   },
+   {
+    "label": "Rogue Access Point",
+    "file": "roadmaps/cyber-security/content/rogue-access-point@Ee7LfbhwJbiWjJ3b_bbni.md"
+   },
+   {
+    "label": "Roles of Compliance and Auditors",
+    "file": "roadmaps/cyber-security/content/roles-of-compliance-and-auditors@kqT0FRLt9Ak9P8PhHldO-.md"
+   },
+   {
+    "label": "route",
+    "file": "roadmaps/cyber-security/content/route@xFuWk7M-Vctk_xb7bHbWs.md"
+   },
+   {
+    "label": "Router",
+    "file": "roadmaps/cyber-security/content/router@lwSFIbIX-xOZ0QK2sGFb1.md"
+   },
+   {
+    "label": "S3",
+    "file": "roadmaps/cyber-security/content/s3@2jsTgT7k8MeaDtx6RJhOP.md"
+   },
+   {
+    "label": "SaaS",
+    "file": "roadmaps/cyber-security/content/saas@sVw5KVNxPEatBRKb2ZbS_.md"
+   },
+   {
+    "label": "Salting",
+    "file": "roadmaps/cyber-security/content/salting@jqWhR6oTyX6yolUBv71VC.md"
+   },
+   {
+    "label": "Sandboxing",
+    "file": "roadmaps/cyber-security/content/sandboxing@SLKwuLHHpC7D1FqrpPRAe.md"
+   },
+   {
+    "label": "pwn.college",
+    "file": "roadmaps/cyber-security/content/sans-holiday-hack-challenge@WCeJrvWl837m1BIjuA1Mu.md"
+   },
+   {
+    "label": "Security Skills and Knowledge",
+    "file": "roadmaps/cyber-security/content/security-skills-and-knowledge@_hYN0gEi9BL24nptEtXWU.md"
+   },
+   {
+    "label": "SFTP",
+    "file": "roadmaps/cyber-security/content/sftp@YEy6o-clTBKZp1yOkLwNb.md"
+   },
+   {
+    "label": "Shoulder Surfing",
+    "file": "roadmaps/cyber-security/content/shoulder-surfing@FD0bkmxNpPXiUB_NevEUf.md"
+   },
+   {
+    "label": "SIEM",
+    "file": "roadmaps/cyber-security/content/siem@c2kY3wZVFKZYxMARhLIwO.md"
+   },
+   {
+    "label": "Sinkholes",
+    "file": "roadmaps/cyber-security/content/sinkholes@oFgyQYL3Ws-l7B5AF-bTR.md"
+   },
+   {
+    "label": "S/MIME",
+    "file": "roadmaps/cyber-security/content/smime@9rmDvycXFcsGOq3v-_ziD.md"
+   },
+   {
+    "label": "Smishing",
+    "file": "roadmaps/cyber-security/content/smishing@d4U6Jq-CUB1nNN2OCFoum.md"
+   },
+   {
+    "label": "Security Orchestration, Automation, and Response (SOAR)",
+    "file": "roadmaps/cyber-security/content/soar@i0ulrA-GJrNhIVmzdWDrn.md"
+   },
+   {
+    "label": "Social Engineering",
+    "file": "roadmaps/cyber-security/content/social-engineering@O1VceThdxRlgQ6DcGyY7Y.md"
+   },
+   {
+    "label": "Spam vs. Spim",
+    "file": "roadmaps/cyber-security/content/spam-vs-spim@cbEMUyg_btIPjdx-XqIM5.md"
+   },
+   {
+    "label": "Spoofing",
+    "file": "roadmaps/cyber-security/content/spoofing@LteSouUtAj3JWWOzcjQPl.md"
+   },
+   {
+    "label": "What is SQL Injection?",
+    "file": "roadmaps/cyber-security/content/sql-injection@P-Am25WJV8cFd_KsX7cdj.md"
+   },
+   {
+    "label": "SRTP",
+    "file": "roadmaps/cyber-security/content/srtp@_9lQSG6fn69Yd9rs1pQdL.md"
+   },
+   {
+    "label": "SSH",
+    "file": "roadmaps/cyber-security/content/ssh@8Mog890Lj-gVBpWa05EzT.md"
+   },
+   {
+    "label": "SSL / TLS",
+    "file": "roadmaps/cyber-security/content/ssl--tls@LKK1A5-xawA7yCIAWHS8P.md"
+   },
+   {
+    "label": "SSL and TLS Basics",
+    "file": "roadmaps/cyber-security/content/ssl-and-tls-basics@dJ0NUsODFhk52W2zZxoPh.md"
+   },
+   {
+    "label": "SSL vs TLS",
+    "file": "roadmaps/cyber-security/content/ssl-vs-tls@6ILPXeUDDmmYRiA_gNTSr.md"
+   },
+   {
+    "label": "Single Sign-On (SSO)",
+    "file": "roadmaps/cyber-security/content/sso@xL32OqDKm6O043TYgVV1r.md"
+   },
+   {
+    "label": "Stakeholders",
+    "file": "roadmaps/cyber-security/content/stakeholders@lv6fI3WeJawuCbwKtMRIh.md"
+   },
+   {
+    "label": "Star",
+    "file": "roadmaps/cyber-security/content/star@P0ZhAXd_H-mTOMr13Ag31.md"
+   },
+   {
+    "label": "subnet mask",
+    "file": "roadmaps/cyber-security/content/subnet-mask@f-v8qtweWXFY_Ryo3oYUF.md"
+   },
+   {
+    "label": "Switch",
+    "file": "roadmaps/cyber-security/content/switch@r9byGV8XuBPzoqj5ZPf2W.md"
+   },
+   {
+    "label": "Syslogs",
+    "file": "roadmaps/cyber-security/content/syslogs@7oFwRkmoZom8exMDtMslX.md"
+   },
+   {
+    "label": "tail",
+    "file": "roadmaps/cyber-security/content/tail@762Wf_Eh-3zq69CZZiIjR.md"
+   },
+   {
+    "label": "Tailgating",
+    "file": "roadmaps/cyber-security/content/tailgating@o-keJgF9hmifQ_hUD91iN.md"
+   },
+   {
+    "label": "Tcpdump",
+    "file": "roadmaps/cyber-security/content/tcpdump@y8GaUNpaCT1Ai88wPOk6d.md"
+   },
+   {
+    "label": "Tracert",
+    "file": "roadmaps/cyber-security/content/tracert@cSz9Qx3PGwmhq3SSKYKfg.md"
+   },
+   {
+    "label": "Tracert",
+    "file": "roadmaps/cyber-security/content/tracert@jJtS0mgCYc0wbjuXssDRO.md"
+   },
+   {
+    "label": "Troubleshooting",
+    "file": "roadmaps/cyber-security/content/troubleshooting@xeRWOX1fWQDLNLWMAFTEe.md"
+   },
+   {
+    "label": "True Positives and True Negatives",
+    "file": "roadmaps/cyber-security/content/true-negative--true-positive@M6uwyD4ibguxytf1od-og.md"
+   },
+   {
+    "label": "TryHackMe",
+    "file": "roadmaps/cyber-security/content/tryhackme@kht-L7_v-DbglMYUHuchp.md"
+   },
+   {
+    "label": "Typosquatting",
+    "file": "roadmaps/cyber-security/content/typo-squatting@0LeDwj_tMaXjQBBOUJ5CL.md"
+   },
+   {
+    "label": "Backups and Resiliency",
+    "file": "roadmaps/cyber-security/content/understand-backups-and-resiliency@9asy3STW4oTYYHcUazaRj.md"
+   },
+   {
+    "label": "Digital Forensics",
+    "file": "roadmaps/cyber-security/content/understand-basics-of-forensics@7KLGFfco-hw7a62kXtS3d.md"
+   },
+   {
+    "label": "Popular Productivity Suites",
+    "file": "roadmaps/cyber-security/content/understand-basics-of-popular-suites@_7RjH4Goi0x6Noy6za0rP.md"
+   },
+   {
+    "label": "CIA Triad",
+    "file": "roadmaps/cyber-security/content/understand-cia-triad@uz6ELaLEu9U4fHVfnQiOa.md"
+   },
+   {
+    "label": "Common Exploit Frameworks",
+    "file": "roadmaps/cyber-security/content/understand-common-exploit-frameworks@Lg7mz4zeCToEzZBFxYuaU.md"
+   },
+   {
+    "label": "Common Hacking Tools",
+    "file": "roadmaps/cyber-security/content/understand-common-hacking-tools@rzY_QsvnC1shDTPQ-til0.md"
+   },
+   {
+    "label": "Defense in Depth",
+    "file": "roadmaps/cyber-security/content/understand-concept-of-defense-in-depth@Rae-f9DHDZuwIwW6eRtKF.md"
+   },
+   {
+    "label": "Isolation",
+    "file": "roadmaps/cyber-security/content/understand-concept-of-isolation@aDF7ZcOX9uR8l0W4aqhYn.md"
+   },
+   {
+    "label": "Runbooks",
+    "file": "roadmaps/cyber-security/content/understand-concept-of-runbooks@Ec6EairjFJLCHc7b-1xxe.md"
+   },
+   {
+    "label": "Handshakes",
+    "file": "roadmaps/cyber-security/content/understand-handshakes@zQx_VUS1zRmF4zCGjJD5-.md"
+   },
+   {
+    "label": "Understanding Permissions",
+    "file": "roadmaps/cyber-security/content/understand-permissions@bTfL7cPOmBBFl-eHxUJI6.md"
+   },
+   {
+    "label": "Cloud Deployment Basics",
+    "file": "roadmaps/cyber-security/content/understand-the-basics-and-general-flow-of-deploying-in-the-cloud@XL3FVeGFDhAl_gSol6Tjt.md"
+   },
+   {
+    "label": "Infrastructure as Code",
+    "file": "roadmaps/cyber-security/content/understand-the-concept-of-infrastructure-as-code@RJctUpvlUJGAdwBNtDSXw.md"
+   },
+   {
+    "label": "Cloud Security Concepts",
+    "file": "roadmaps/cyber-security/content/understand-the-concept-of-security-in-the-cloud@ThLsXkqLw--uddHz0spCH.md"
+   },
+   {
+    "label": "Serverless Computing",
+    "file": "roadmaps/cyber-security/content/understand-the-concept-of-serverless@-83ltMEl3le3yD68OFnTM.md"
+   },
+   {
+    "label": "Understanding Risk in Cybersecurity",
+    "file": "roadmaps/cyber-security/content/understand-the-definition-of-risk@ggAja18sBUUdCfVsT0vCv.md"
+   },
+   {
+    "label": "Cloud vs. On-Premises",
+    "file": "roadmaps/cyber-security/content/understand-the-differences-between-cloud-and-on-premises@KGjYM4Onr5GQf1Yv9IabI.md"
+   },
+   {
+    "label": "OSI Model",
+    "file": "roadmaps/cyber-security/content/understand-the-osi-model@OXUd1UPPsBhNoUGLKZJGV.md"
+   },
+   {
+    "label": "urlscan",
+    "file": "roadmaps/cyber-security/content/urlscan@lMiW2q-b72KUl-2S7M6Vb.md"
+   },
+   {
+    "label": "UrlVoid",
+    "file": "roadmaps/cyber-security/content/urlvoid@lFt1k1Q-NlWWqyDA3gWD1.md"
+   },
+   {
+    "label": "VirtualBox",
+    "file": "roadmaps/cyber-security/content/virtualbox@vGVFhZXYOZOy4qFpLLbxp.md"
+   },
+   {
+    "label": "VirusTotal",
+    "file": "roadmaps/cyber-security/content/virustotal@rxzcAzHjzIc9lkWSw0fef.md"
+   },
+   {
+    "label": "VLAN Hopping",
+    "file": "roadmaps/cyber-security/content/vlan-hopping@u4hySof6if5hiONSaW-Uf.md"
+   },
+   {
+    "label": "VLAN",
+    "file": "roadmaps/cyber-security/content/vlan@d5Cv3EXf6OXW19yPJ4x6e.md"
+   },
+   {
+    "label": "Virtual Machines",
+    "file": "roadmaps/cyber-security/content/vm@251sxqoHggQ4sZ676iX5w.md"
+   },
+   {
+    "label": "VM",
+    "file": "roadmaps/cyber-security/content/vm@ZTC5bLWEIQcdmowc7sk_E.md"
+   },
+   {
+    "label": "VMWare",
+    "file": "roadmaps/cyber-security/content/vmware@AjywuCZdBi9atGUbetlUL.md"
+   },
+   {
+    "label": "Virtual Private Networks (VPNs)",
+    "file": "roadmaps/cyber-security/content/vpn@gTozEpxJeG1NTkVBHH-05.md"
+   },
+   {
+    "label": "VulnHub",
+    "file": "roadmaps/cyber-security/content/vulnhub@W94wY_otBuvVW_-EFlKA6.md"
+   },
+   {
+    "label": "WADCOMS",
+    "file": "roadmaps/cyber-security/content/wadcoms@Rnpx7VkhrBkSQTni6UuTR.md"
+   },
+   {
+    "label": "WAN",
+    "file": "roadmaps/cyber-security/content/wan@vCkTJMkDXcQmwsmeNUAX5.md"
+   },
+   {
+    "label": "Watering Hole Attack",
+    "file": "roadmaps/cyber-security/content/watering-hole-attack@dcvuKHq0nHgHLcLwtl4IJ.md"
+   },
+   {
+    "label": "OWASP Top 10 and Web-Based Attacks",
+    "file": "roadmaps/cyber-security/content/web-based-attacks-and-owasp10@fyOYVqiBqyKC4aqc6-y0q.md"
+   },
+   {
+    "label": "Whaling",
+    "file": "roadmaps/cyber-security/content/whaling@KSwl6sX2W47vUmytpm8LH.md"
+   },
+   {
+    "label": "Whishing",
+    "file": "roadmaps/cyber-security/content/whishing@M65fCl72qlF0VTbGNT6du.md"
+   },
+   {
+    "label": "WHOIS",
+    "file": "roadmaps/cyber-security/content/whois@-RnlvUltJ9IDtH0HEnMbN.md"
+   },
+   {
+    "label": "WiFi",
+    "file": "roadmaps/cyber-security/content/wifi@fUBNKHNPXbemRYrnzH3VT.md"
+   },
+   {
+    "label": "Windows",
+    "file": "roadmaps/cyber-security/content/windows@BNUKEQ4YpZmIhSPQdkHgU.md"
+   },
+   {
+    "label": "WinHex",
+    "file": "roadmaps/cyber-security/content/winhex@gNan93Mg9Ym2AF3Q2gqoi.md"
+   },
+   {
+    "label": "Wireshark",
+    "file": "roadmaps/cyber-security/content/wireshark@Sm9bxKUElINHND8FdZ5f2.md"
+   },
+   {
+    "label": "WLAN",
+    "file": "roadmaps/cyber-security/content/wlan@QCVYF1rmPsMVtklBNDNaB.md"
+   },
+   {
+    "label": "WPA, WPA2, WPA3, and WEP",
+    "file": "roadmaps/cyber-security/content/wpa-vs-wpa2-vs-wpa3-vs-wep@MBnDE0VyVh2u2p-r90jVk.md"
+   },
+   {
+    "label": "WPS",
+    "file": "roadmaps/cyber-security/content/wps@HSCGbM2-aTnJWUX6jGaDP.md"
+   },
+   {
+    "label": "Cross-Site Scripting (XSS)",
+    "file": "roadmaps/cyber-security/content/xss@2jo1r9O_rCnDwRv1_4Wo-.md"
+   },
+   {
+    "label": "Zero-Day Exploits",
+    "file": "roadmaps/cyber-security/content/zero-day@v9njgIxZyabJZ5iND3JGc.md"
+   },
+   {
+    "label": "Zero-Day Exploits",
+    "file": "roadmaps/cyber-security/content/zero-day@zqRaMmqcLfx400kJ-h0LO.md"
+   }
+  ]
+ },
+ "QA Engineer": {
+  "roadmap": "QA Engineer",
+  "source": "roadmap.sh open-source content, github.com/kamranahmedse/developer-roadmap @ 7fe3c2333d",
+  "nodes": [
+   {
+    "label": "Accessibility Testing",
+    "file": "roadmaps/qa/content/accessibility-testing@zGzpjxz3nvVH9Eu3NOPbk.md"
+   },
+   {
+    "label": "Accessibility testing",
+    "file": "roadmaps/qa/content/accessibility-tests@mmDIqSD6MU3ZhWREGI5E2.md"
+   },
+   {
+    "label": "Agile Model",
+    "file": "roadmaps/qa/content/agile-model@47NXgbc1OTGE06qXxlQoh.md"
+   },
+   {
+    "label": "Ajax",
+    "file": "roadmaps/qa/content/ajax@jn02FD5hjhZFVWaJjjNN3.md"
+   },
+   {
+    "label": "Allure",
+    "file": "roadmaps/qa/content/allure@jaHOo-vZGjTnABxQKMT3_.md"
+   },
+   {
+    "label": "Appium",
+    "file": "roadmaps/qa/content/appium@UIKUiCfSw5MkrRJZ3Ah3x.md"
+   },
+   {
+    "label": "Artillery",
+    "file": "roadmaps/qa/content/artillery@j1DYOQbIUT1tw_9WIPBkE.md"
+   },
+   {
+    "label": "Assembla",
+    "file": "roadmaps/qa/content/assembla@xLPE9CqqiYz0miMFI3ThY.md"
+   },
+   {
+    "label": "Acceptance Test-Driven Development (ATDD)",
+    "file": "roadmaps/qa/content/atdd@isNJ0To1bBJvn899DITei.md"
+   },
+   {
+    "label": "Atlassian",
+    "file": "roadmaps/qa/content/atlassian@wVqbs8Rh0WjLQqJZ0XiF0.md"
+   },
+   {
+    "label": "Attack vectors",
+    "file": "roadmaps/qa/content/attack-vectors@x3HEti8-xF9Mxe5ELBM9T.md"
+   },
+   {
+    "label": "Authentication / Authorization",
+    "file": "roadmaps/qa/content/authentication--authorization@75-XdVA4BL6UrcvpC9grx.md"
+   },
+   {
+    "label": "Axe",
+    "file": "roadmaps/qa/content/axe@_4jJ8YQeLcaT-z38kxRRR.md"
+   },
+   {
+    "label": "Azure DevOps",
+    "file": "roadmaps/qa/content/azure-devops-services@u0tKd7HZVN2gGv9Cz3jHz.md"
+   },
+   {
+    "label": "Backend Automation",
+    "file": "roadmaps/qa/content/backend-automation@mPaMQ5h8ZcXKOfcuSwB2-.md"
+   },
+   {
+    "label": "Bamboo",
+    "file": "roadmaps/qa/content/bamboo@j4J5OhHEf7t-LVNkNVW3M.md"
+   },
+   {
+    "label": "Behavior-Driven Development",
+    "file": "roadmaps/qa/content/bdd@VQOrMKGC-dBJ7CzLclviT.md"
+   },
+   {
+    "label": "Bitbucket",
+    "file": "roadmaps/qa/content/bitbucket@4xlbvY7NS3cemSZsEQAkD.md"
+   },
+   {
+    "label": "Black box testing",
+    "file": "roadmaps/qa/content/black-box-testing@2zfwE6uzGYc2qnvOZ47LB.md"
+   },
+   {
+    "label": "Browser Devtools",
+    "file": "roadmaps/qa/content/browser--dev-tools@cHI05cf8fLh3XB1Bt6jNP.md"
+   },
+   {
+    "label": "BugBug",
+    "file": "roadmaps/qa/content/bugbug@wUq-qEIh-tazYhgQQUqGG.md"
+   },
+   {
+    "label": "Caching",
+    "file": "roadmaps/qa/content/caching@qvlA7iIOvoWMXm5MCAysZ.md"
+   },
+   {
+    "label": "Chrome DevTools",
+    "file": "roadmaps/qa/content/chrome-devtools@Xadg2WZTz6Cc_Ir9FsbgY.md"
+   },
+   {
+    "label": "CI / CD",
+    "file": "roadmaps/qa/content/ci--cd@-n2yAprKdWg3YVi2vp25d.md"
+   },
+   {
+    "label": "CircleCI",
+    "file": "roadmaps/qa/content/circle-ci@z1kZkWTL_RRPZY59aWylU.md"
+   },
+   {
+    "label": "Compatibility",
+    "file": "roadmaps/qa/content/compatibility@RD0vRC-OL2ReYLT1leJMs.md"
+   },
+   {
+    "label": "CSR vs SSR",
+    "file": "roadmaps/qa/content/csr-vs-ssr@-2RU50LUPwCQ8XRaMslY-.md"
+   },
+   {
+    "label": "Cypress",
+    "file": "roadmaps/qa/content/cypress@5cMhZ-7YMQ6ccs-AaIi-0.md"
+   },
+   {
+    "label": "Cypress",
+    "file": "roadmaps/qa/content/cypress@D7zGshmgwqWluF-W7OTWe.md"
+   },
+   {
+    "label": "Cypress",
+    "file": "roadmaps/qa/content/cypress@iQ7xwiA6xmbLyRIkI7tXM.md"
+   },
+   {
+    "label": "Datadog",
+    "file": "roadmaps/qa/content/datadog@Y2I_dcVZb4xZremXoajjx.md"
+   },
+   {
+    "label": "Delphix",
+    "file": "roadmaps/qa/content/delphix@V54fh772XfHHIFQoyMCOo.md"
+   },
+   {
+    "label": "Detox",
+    "file": "roadmaps/qa/content/detox@gZnNHDjFMI003Od7u2RNa.md"
+   },
+   {
+    "label": "Drone",
+    "file": "roadmaps/qa/content/drone@3oDyxhhbCCqxuCh1sT9VC.md"
+   },
+   {
+    "label": "Email Testing",
+    "file": "roadmaps/qa/content/email-testing@G-F6jQTOAZ2kQ36F-VrBB.md"
+   },
+   {
+    "label": "Espresso",
+    "file": "roadmaps/qa/content/espresso@stMeB1U3SfuefZ-yS8wGF.md"
+   },
+   {
+    "label": "Exploratory testing",
+    "file": "roadmaps/qa/content/exploratory-testing@2h6mJeIFCU72J7aggTvnQ.md"
+   },
+   {
+    "label": "Frontend automation",
+    "file": "roadmaps/qa/content/frontend-automation@hU5OCnEe3tG206xuGsVFd.md"
+   },
+   {
+    "label": "Functional Testing",
+    "file": "roadmaps/qa/content/functional-testing@o4xmFhw_ilWdhpCiEotck.md"
+   },
+   {
+    "label": "Gatling",
+    "file": "roadmaps/qa/content/gatling@J1Yx1VcO20Lc3r3PdGpUW.md"
+   },
+   {
+    "label": "Ghost Inspector",
+    "file": "roadmaps/qa/content/ghost-inspector@mX7bNNP7WjFdlsRK6qIgy.md"
+   },
+   {
+    "label": "Git",
+    "file": "roadmaps/qa/content/git@WrqKdOTRUiOnc1aIhTZeB.md"
+   },
+   {
+    "label": "GitHub",
+    "file": "roadmaps/qa/content/github@v4gjV1qolrFXdESrY9bzG.md"
+   },
+   {
+    "label": "GitLab CI",
+    "file": "roadmaps/qa/content/gitlab-ci@iW3oaTl7c3a1kNlCKy-13.md"
+   },
+   {
+    "label": "GitLab",
+    "file": "roadmaps/qa/content/gitlab@RfwyTgwfb_xu5H9N-8_s9.md"
+   },
+   {
+    "label": "Gmail Tester",
+    "file": "roadmaps/qa/content/gmail-tester@mIM9ausl_tSUNPUerIfEr.md"
+   },
+   {
+    "label": "Grafana",
+    "file": "roadmaps/qa/content/grafana@8CztIu0BOPZZRZsqR9asW.md"
+   },
+   {
+    "label": "Gray Box Testing",
+    "file": "roadmaps/qa/content/gray-box-testing@ZmWEG7Wu-h7bZe6pGxqDg.md"
+   },
+   {
+    "label": "Headless Chrome",
+    "file": "roadmaps/qa/content/headless-chrome@JO--NVMs3saUNjh3mcd7z.md"
+   },
+   {
+    "label": "Headless Fox",
+    "file": "roadmaps/qa/content/headless-fox@ryoSezFNeiunCAZygCbaQ.md"
+   },
+   {
+    "label": "Headless Testing",
+    "file": "roadmaps/qa/content/headless-testing@Pm-Wx7Z3jCUFcafetsQYi.md"
+   },
+   {
+    "label": "HTML, CSS, JavaScript",
+    "file": "roadmaps/qa/content/html-css-javascript@pYkfl-4gMHRj9wIeH8RTP.md"
+   },
+   {
+    "label": "HTML Unit",
+    "file": "roadmaps/qa/content/html-unit@-Sf7DLr8Ywoorrmsx3bfd.md"
+   },
+   {
+    "label": "Integration Testing",
+    "file": "roadmaps/qa/content/integration-testing@a_vwz-onn6QEoc27N6oBc.md"
+   },
+   {
+    "label": "Jasmine",
+    "file": "roadmaps/qa/content/jasmine@HP55XWH18THmCNjCq-gBl.md"
+   },
+   {
+    "label": "Jenkins",
+    "file": "roadmaps/qa/content/jenkins@3l2dkN1vBy9johFhAgZhT.md"
+   },
+   {
+    "label": "Jest",
+    "file": "roadmaps/qa/content/jest@ZeJSeYs8fkZLQ-Pc3TqEM.md"
+   },
+   {
+    "label": "JMeter",
+    "file": "roadmaps/qa/content/jmeter@UeeDNUPZ61_HHgcaF9-__.md"
+   },
+   {
+    "label": "JUnit",
+    "file": "roadmaps/qa/content/junit@5bNdrymdzqL0VbTqWt8r2.md"
+   },
+   {
+    "label": "k6",
+    "file": "roadmaps/qa/content/k6@Jcp29_ASj9QZ_DjDBIapJ.md"
+   },
+   {
+    "label": "Kanban",
+    "file": "roadmaps/qa/content/kanban@cJyQx-LBcOL11nkK-P2JH.md"
+   },
+   {
+    "label": "Karateframework",
+    "file": "roadmaps/qa/content/karateframework@8zXn8R9OGWTmreBpstj03.md"
+   },
+   {
+    "label": "Kibana",
+    "file": "roadmaps/qa/content/kibana@DCZyXcx8H2MTPcyKOhn2_.md"
+   },
+   {
+    "label": "Learn the Fundamentals",
+    "file": "roadmaps/qa/content/learn-the-fundamentals@m1wX27XBWKXZcTMH2U1xp.md"
+   },
+   {
+    "label": "Lighthouse",
+    "file": "roadmaps/qa/content/lighthouse@fkUxhrP3LhtIVgIP9Dxar.md"
+   },
+   {
+    "label": "Load & Performance Testing",
+    "file": "roadmaps/qa/content/load--performance-testing@wTfvbS62eyitDT8pLsVhj.md"
+   },
+   {
+    "label": "Load Testing",
+    "file": "roadmaps/qa/content/load-testing@wmMIL-0ytz7a3JygyB-wc.md"
+   },
+   {
+    "label": "Locust",
+    "file": "roadmaps/qa/content/locust@QjAJIfSQe7WjbyYdGWSP8.md"
+   },
+   {
+    "label": "Mailinator",
+    "file": "roadmaps/qa/content/mailinator@rFjtp3-cnaUmHiKfjPZBn.md"
+   },
+   {
+    "label": "Manage Your Testing",
+    "file": "roadmaps/qa/content/manage-your-testing@pH9h2tjO6raO_g4W8EgKq.md"
+   },
+   {
+    "label": "QA Manual Testing",
+    "file": "roadmaps/qa/content/manual-testing@daUEq4xlh4PIltSdiD4F2.md"
+   },
+   {
+    "label": "Mobile Automation",
+    "file": "roadmaps/qa/content/mobile-automation@ITtBvrJ8dsW-5LQV8tWgO.md"
+   },
+   {
+    "label": "Mocking",
+    "file": "roadmaps/qa/content/mocking@Rj7bQRZZ5CGVO_b1Wwy8X.md"
+   },
+   {
+    "label": "Monitoring and Logs",
+    "file": "roadmaps/qa/content/monitoring--logs@pJvijtG-a0vOq16EFu3Gr.md"
+   },
+   {
+    "label": "New Relic",
+    "file": "roadmaps/qa/content/new-relic@QnNUZQlQ2Jhv34daeIuW8.md"
+   },
+   {
+    "label": "Nightwatch",
+    "file": "roadmaps/qa/content/nightwatch@Ta1leBdu-Y9LryB-0U-CT.md"
+   },
+   {
+    "label": "Non-Functional Testing",
+    "file": "roadmaps/qa/content/non-functional-testing@vYIEsjTKoO1ciypGIDlil.md"
+   },
+   {
+    "label": "OWASP 10",
+    "file": "roadmaps/qa/content/owasp-10@JR-MkszNvv96-S3DpyLeX.md"
+   },
+   {
+    "label": "Pager Duty",
+    "file": "roadmaps/qa/content/pager-duty@DJDegO78Elo83eHjq8IHN.md"
+   },
+   {
+    "label": "Performance Testing",
+    "file": "roadmaps/qa/content/performance-testing@bapKhjye4oWQxTEZ4fl_c.md"
+   },
+   {
+    "label": "Playwright",
+    "file": "roadmaps/qa/content/playwright@0TUq4KRbWTLsLuYI9sgi0.md"
+   },
+   {
+    "label": "Playwright",
+    "file": "roadmaps/qa/content/playwright@CHqfXjRRdS_c6XMnfVVx-.md"
+   },
+   {
+    "label": "Playwright",
+    "file": "roadmaps/qa/content/playwright@ZKOU7dWcrkKzTdt0wxwuO.md"
+   },
+   {
+    "label": "Newman",
+    "file": "roadmaps/qa/content/postman--newman@X_nLwzc1QmShivEjfy6v9.md"
+   },
+   {
+    "label": "Project Management",
+    "file": "roadmaps/qa/content/project-management@ZqgeqqZTGA-y7jVNyPCt4.md"
+   },
+   {
+    "label": "Puppeteer",
+    "file": "roadmaps/qa/content/puppeteer@YKHlLKIlL-Y4ZtHTLfApu.md"
+   },
+   {
+    "label": "Puppeteer",
+    "file": "roadmaps/qa/content/puppeteer@sHyFCf7XQKxGxchaYxp2B.md"
+   },
+   {
+    "label": "QA Mindset",
+    "file": "roadmaps/qa/content/qa-mindset@vZv4Ow5bg_PbKoF557G9S.md"
+   },
+   {
+    "label": "QA Wolf",
+    "file": "roadmaps/qa/content/qa-wolf@414xO4PX9rU0f39aC7awu.md"
+   },
+   {
+    "label": "QTest",
+    "file": "roadmaps/qa/content/qtest@FE_Wp2RPWFDHNaQIBLqH6.md"
+   },
+   {
+    "label": "Root Cause Analysis",
+    "file": "roadmaps/qa/content/rca@BnZDIWW4rl_N1BhWhhTpO.md"
+   },
+   {
+    "label": "Regression Testing",
+    "file": "roadmaps/qa/content/regression-testing@XCeXiKvBblmDArfbWjDvw.md"
+   },
+   {
+    "label": "Repo Hosting Services",
+    "file": "roadmaps/qa/content/repo-hosting-services@XoYsStVqfMeCHkGBlbRhD.md"
+   },
+   {
+    "label": "Reporting",
+    "file": "roadmaps/qa/content/reporting@MyAAsHteSr4JCPEpqjsy9.md"
+   },
+   {
+    "label": "Responsive vs Adaptive",
+    "file": "roadmaps/qa/content/responsive-vs-adaptive@6cGPxfJ9ipij40hnmckxV.md"
+   },
+   {
+    "label": "REST Assured",
+    "file": "roadmaps/qa/content/rest-assured@gECIgOii7C5MzilSbQP9t.md"
+   },
+   {
+    "label": "Robot",
+    "file": "roadmaps/qa/content/robot@nf76o_NYm0-pSIVBFm7IH.md"
+   },
+   {
+    "label": "RunScope",
+    "file": "roadmaps/qa/content/runscope@iceaqeXRYXoGtagWn_B7b.md"
+   },
+   {
+    "label": "SAFe",
+    "file": "roadmaps/qa/content/safe@Tdj051ANlwwpo03X1hjbF.md"
+   },
+   {
+    "label": "Sanity Testing",
+    "file": "roadmaps/qa/content/sanity-testing@Lve3xpC1FU91TQqoDOYv7.md"
+   },
+   {
+    "label": "Scrum",
+    "file": "roadmaps/qa/content/scrum@k3xPwDzA1WUEAwJ6-Q8PW.md"
+   },
+   {
+    "label": "SDLC",
+    "file": "roadmaps/qa/content/sdlc-delivery-model@Pb3QkhSCgRByJHuPxVAlU.md"
+   },
+   {
+    "label": "Secrets Management",
+    "file": "roadmaps/qa/content/secrets-management@YV6ST78AH4J0i2Rw9zhZj.md"
+   },
+   {
+    "label": "Security Testing",
+    "file": "roadmaps/qa/content/security-testing@MahtxMJD3ETHfgk_PQabQ.md"
+   },
+   {
+    "label": "Security Testing",
+    "file": "roadmaps/qa/content/security-testing@wsJXMvRbOTh_VXKhmhPmQ.md"
+   },
+   {
+    "label": "Selenium IDE",
+    "file": "roadmaps/qa/content/selenium-ide@_3HfVT8IDlcgvUM4h6A0_.md"
+   },
+   {
+    "label": "Selenium",
+    "file": "roadmaps/qa/content/selenium@s3HMrqNEVogftCIOZYO61.md"
+   },
+   {
+    "label": "Sentry",
+    "file": "roadmaps/qa/content/sentry@H-2wWlKxD_Q1xVv99GlBj.md"
+   },
+   {
+    "label": "Smoke Testing",
+    "file": "roadmaps/qa/content/smoke-testing@MVShii4LZiWW_gPTJzkty.md"
+   },
+   {
+    "label": "SoapUI",
+    "file": "roadmaps/qa/content/soap-ui@eE9F3YviSpmgor6V5NMj5.md"
+   },
+   {
+    "label": "Spiral Model",
+    "file": "roadmaps/qa/content/spiral@IajllMZxKGa28EK88uAuh.md"
+   },
+   {
+    "label": "Stress Testing",
+    "file": "roadmaps/qa/content/stress-testing@skrOrieK1T0hHj_mJBNsW.md"
+   },
+   {
+    "label": "SWAs, PWAs, JAMStack",
+    "file": "roadmaps/qa/content/swas-pwas-jamstack@_2IwBNhB5SqbPRxGhZyhq.md"
+   },
+   {
+    "label": "Swift Testing",
+    "file": "roadmaps/qa/content/swifttesting@Q6eNkuRI6dPa9X44pwrea.md"
+   },
+   {
+    "label": "TDD - Test Driven Development",
+    "file": "roadmaps/qa/content/tdd@M78baCVYpsk7C6j-VPvPZ.md"
+   },
+   {
+    "label": "TeamCity",
+    "file": "roadmaps/qa/content/teamcity@k3TBVtepeQEGzKGceDkPJ.md"
+   },
+   {
+    "label": "Test Cases and Scenarios",
+    "file": "roadmaps/qa/content/test-cases-and-scenarios@ELnCFVRkO_s5qI_3Yzf5U.md"
+   },
+   {
+    "label": "Test Oracles",
+    "file": "roadmaps/qa/content/test-oracles@Zja25damM2vXMOYCyRZiq.md"
+   },
+   {
+    "label": "Test Planning",
+    "file": "roadmaps/qa/content/test-planning@2U8WRKkuF-YCEWtpgTspF.md"
+   },
+   {
+    "label": "Test Prioritization",
+    "file": "roadmaps/qa/content/test-prioritization@1976f2-opqLqV4ImPJlt0.md"
+   },
+   {
+    "label": "Testing Approaches",
+    "file": "roadmaps/qa/content/testing-approaches@uFOVuenPyOKZGgoJXkwRZ.md"
+   },
+   {
+    "label": "Testing Data Management",
+    "file": "roadmaps/qa/content/testing-data-management@3Ngw17hkW2HPs-OOaHzv-.md"
+   },
+   {
+    "label": "Testing Methodologies",
+    "file": "roadmaps/qa/content/testing-methodologies@7xGXlwgkcGV6BrDDDN71R.md"
+   },
+   {
+    "label": "Testing Techniques",
+    "file": "roadmaps/qa/content/testing-techniques@gQLbDFP00itL260i1BiDe.md"
+   },
+   {
+    "label": "TestLink",
+    "file": "roadmaps/qa/content/testlink@leiCCxLJgXCpk1a--mE83.md"
+   },
+   {
+    "label": "TestRail",
+    "file": "roadmaps/qa/content/testrail@5Tn6Wtw8QE56LZ9BlRAmW.md"
+   },
+   {
+    "label": "Test Rail",
+    "file": "roadmaps/qa/content/testrail@o4nkmhEDGwi8yE6DSwZi5.md"
+   },
+   {
+    "label": "Travis CI",
+    "file": "roadmaps/qa/content/travis-ci@Rz1E97EQCxESu44dTQd5t.md"
+   },
+   {
+    "label": "Trello",
+    "file": "roadmaps/qa/content/trello@dmfMp6ydjtHo6oKv97AzB.md"
+   },
+   {
+    "label": "UAT",
+    "file": "roadmaps/qa/content/uat@Ls_pezva7_ZW2HHn7RvO4.md"
+   },
+   {
+    "label": "Unit Testing",
+    "file": "roadmaps/qa/content/unit-testing@PMO3M33U6RuvNdINvqIAA.md"
+   },
+   {
+    "label": "V Model",
+    "file": "roadmaps/qa/content/v-model@zELjfWwfEYSc1YO8JLoJn.md"
+   },
+   {
+    "label": "Vegeta",
+    "file": "roadmaps/qa/content/vegeta@LGZlOPNYQp0O_vapnciEI.md"
+   },
+   {
+    "label": "Verification and Validation",
+    "file": "roadmaps/qa/content/verification-and-validation@vP76hqx-8Pri7sxdJDGV5.md"
+   },
+   {
+    "label": "Version Control Systems",
+    "file": "roadmaps/qa/content/version-control-system@s8o5fXu3XHrMduh8snLwu.md"
+   },
+   {
+    "label": "Vulnerability Scanning",
+    "file": "roadmaps/qa/content/vulnerability-scanning@mKM27KrX1CEViOwz1EDtQ.md"
+   },
+   {
+    "label": "Waterfall Model",
+    "file": "roadmaps/qa/content/waterfall@7h-Xfp2Foiyn7-pI0w7ft.md"
+   },
+   {
+    "label": "Wave",
+    "file": "roadmaps/qa/content/wave@Lb1ctvpMcKIvsC0WQ5q43.md"
+   },
+   {
+    "label": "Webdriver.io",
+    "file": "roadmaps/qa/content/webdriverio@cFhOYHgq1_MUSXjDI_fFN.md"
+   },
+   {
+    "label": "WebPageTest",
+    "file": "roadmaps/qa/content/webpage-test@igbQfUpmMSKYyAOVkSCLM.md"
+   },
+   {
+    "label": "What is Quality Assurance?",
+    "file": "roadmaps/qa/content/what-is-quality-assurance@JInFH3JRvAxjvpIFKjUiP.md"
+   },
+   {
+    "label": "White Box Testing",
+    "file": "roadmaps/qa/content/white-box-testing@y4QnZ2xQyc4x6Kr-eGBer.md"
+   },
+   {
+    "label": "XP",
+    "file": "roadmaps/qa/content/xp@4SLrNPD_No05CKeAVDFn5.md"
+   },
+   {
+    "label": "YouTrack",
+    "file": "roadmaps/qa/content/youtrack@6bS1YjGJHARAUKTywYMU9.md"
+   },
+   {
+    "label": "Zephyr",
+    "file": "roadmaps/qa/content/zephyr@aGvbxmZCHbbt9PgXL1ooJ.md"
+   },
+   {
+    "label": "Zombie.js",
+    "file": "roadmaps/qa/content/zombiejs@m0gT774b59xsSJKrrjTxq.md"
+   }
+  ]
+ }
+}
